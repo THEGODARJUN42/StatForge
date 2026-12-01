@@ -1,0 +1,50 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "win": "2.2091",
+        "android": "2.2091",
+        "mac": "2.2091",
+        "ios": "2.2091"
+    },
+    "id": "thegodarjun42.statforge",
+    "name": "StatForge",
+    "version": "v1.0.0",
+    "developer": "THEGODARJUN42",
+    "description": "Edit your Geometry Dash player stats.",
+    "settings": {
+        "stars": {
+            "name": "Stars",
+            "description": "Set your Star count",
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "moons": {
+            "name": "Moons",
+            "description": "Set your Moon count",
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "diamonds": {
+            "name": "Diamonds",
+            "description": "Set your Diamond count",
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "demons": {
+            "name": "Demons",
+            "description": "Set your Demon count",
+            "type": "int",
+            "default": 0,
+            "min": 0
+        },
+        "apply-on-startup": {
+            "name": "Apply Stats Automatically",
+            "description": "Apply these values when entering the main menu",
+            "type": "bool",
+            "default": false
+        }
+    }
+}
